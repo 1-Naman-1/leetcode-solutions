@@ -1,12 +1,12 @@
 {
-  "totalSolved": 56,
-  "currentStreak": 2,
+  "totalSolved": 57,
+  "currentStreak": 1,
   "maxStreak": 7,
-  "lastSyncDate": "2026-11-27",
+  "lastSyncDate": "2026-11-30",
   "todayCount": 1,
   "difficultyCounts": {
     "easy": 17,
-    "medium": 34,
+    "medium": 35,
     "hard": 5,
     "basic": 0
   },
@@ -66,7 +66,8 @@
     "LeetCode_Minimum_Operations_to_Make_Mountain_Array_I": true,
     "LeetCode_Maximum_Subarray_With_Equal_Products": true,
     "LeetCode_Stone_Removal_Game": true,
-    "LeetCode_Minimum_Positive_Sum_Subarray_": true
+    "LeetCode_Minimum_Positive_Sum_Subarray_": true,
+    "LeetCode_Count_Valid_K-Distance_Strings": true
   },
   "activityHistory": {
     "2026-10-29": 6,
@@ -90,9 +91,10 @@
     "2026-11-23": 1,
     "2026-11-24": 1,
     "2026-11-26": 1,
-    "2026-11-27": 1
+    "2026-11-27": 1,
+    "2026-11-30": 1
   },
   "todayProblems": [
-    "Minimum Positive Sum Subarray "
+    "Count Valid K-Distance Strings"
   ]
 }
