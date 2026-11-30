@@ -57,3 +57,4 @@
 | 55 | [Stone Removal Game](./LeetCode/Easy/Stone%20Removal%20Game) | [LeetCode](https://leetcode.com/problems/stone-removal-game/) | Easy | 26 Nov 2026 | 04:50 pm |
 | 56 | [Minimum Positive Sum Subarray ](./LeetCode/Easy/Minimum%20Positive%20Sum%20Subarray%20) | [LeetCode](https://leetcode.com/problems/minimum-positive-sum-subarray/) | Easy | 27 Nov 2026 | 11:11 pm |
 | 57 | [Count Valid K-Distance Strings](./LeetCode/Medium/Count%20Valid%20K-Distance%20Strings) | [LeetCode](https://leetcode.com/problems/count-valid-k-distance-strings/) | Medium | 30 Nov 2026 | 10:42 pm |
+| 58 | [Find the Mirror Exception](./LeetCode/Easy/Find%20the%20Mirror%20Exception) | [LeetCode](https://leetcode.com/problems/find-the-mirror-exception/) | Easy | 30 Nov 2026 | 10:47 pm |
