@@ -59,3 +59,4 @@
 | 57 | [Count Valid K-Distance Strings](./LeetCode/Medium/Count%20Valid%20K-Distance%20Strings) | [LeetCode](https://leetcode.com/problems/count-valid-k-distance-strings/) | Medium | 30 Nov 2026 | 10:42 pm |
 | 58 | [Find the Mirror Exception](./LeetCode/Easy/Find%20the%20Mirror%20Exception) | [LeetCode](https://leetcode.com/problems/find-the-mirror-exception/) | Easy | 30 Nov 2026 | 10:47 pm |
 | 59 | [Find the Distance Value Between Two Arrays](./LeetCode/Easy/Find%20the%20Distance%20Value%20Between%20Two%20Arrays) | [LeetCode](https://leetcode.com/problems/find-the-distance-value-between-two-arrays/) | Easy | 01 Dec 2026 | 03:12 pm |
+| 60 | [Maximum Length Substring With Two Occurrences](./LeetCode/Easy/Maximum%20Length%20Substring%20With%20Two%20Occurrences) | [LeetCode](https://leetcode.com/problems/maximum-length-substring-with-two-occurrences/) | Easy | 02 Dec 2026 | 07:16 pm |
