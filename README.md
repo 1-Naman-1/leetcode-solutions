@@ -61,3 +61,4 @@
 | 59 | [Find the Distance Value Between Two Arrays](./LeetCode/Easy/Find%20the%20Distance%20Value%20Between%20Two%20Arrays) | [LeetCode](https://leetcode.com/problems/find-the-distance-value-between-two-arrays/) | Easy | 01 Dec 2026 | 03:12 pm |
 | 60 | [Maximum Length Substring With Two Occurrences](./LeetCode/Easy/Maximum%20Length%20Substring%20With%20Two%20Occurrences) | [LeetCode](https://leetcode.com/problems/maximum-length-substring-with-two-occurrences/) | Easy | 02 Dec 2026 | 07:16 pm |
 | 61 | [First Matching Character From Both Ends](./LeetCode/Easy/First%20Matching%20Character%20From%20Both%20Ends) | [LeetCode](https://leetcode.com/problems/first-matching-character-from-both-ends/) | Easy | 04 Dec 2026 | 06:43 pm |
+| 62 | [Resulting String After Adjacent Removals](./LeetCode/Medium/Resulting%20String%20After%20Adjacent%20Removals) | [LeetCode](https://leetcode.com/problems/resulting-string-after-adjacent-removals/) | Medium | 05 Dec 2026 | 11:08 pm |
