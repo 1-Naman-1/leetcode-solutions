@@ -1,0 +1,98 @@
+#include <iostream>
+#include <vector>
+#include <string>
+#include <algorithm>
+#include <cmath>
+#include <unordered_map>
+#include <set>
+#include <queue>
+#include <stack>
+#include <numeric>
+#include <climits>
+typedef long long int ll;
+
+typedef long long int ll;
+
+ 
+using namespace std;
+ 
+int main() {
+	// your code goes hereint n;
+	
+    ll t;
+    cin>>t;
+   while(t>0){
+	ll n;
+	cin>>n;
+	vector<ll> arr(n+1);
+	unordered_map<ll,ll> mpp;
+	ll total=0;
+	
+	for(int i=1;i<=n;i++){
+		cin>>arr[i];
+		total+=arr[i];
+	}
+	
+	vector<ll> suffix(n+2,0);
+	for(int i=n;i>=1;i--){
+		suffix[i]=arr[i]+suffix[i+1];
+	}
+	ll ans=0;
+	
+	mpp[suffix[n]]++;
+	
+	
+	for(int i=n-2;i>=1;i--){
+		ll c = total - suffix[i+1];
+		if(c!=0){
+			if(c!=-1){
+				if((total-c)%(c+1)==0){
+					ll b = (total-c)/(c+1);
+				   if(b!=0){
+				   	   ans=ans+mpp[b];
+				   }
+				}
+			}
+			else{
+				if(total==-1){
+					ll left = n - i - 1;
+					ans+=left - mpp[0];
+					
+				}
+			}
+		}
+		mpp[suffix[i+1]]++;
+		
+	}
+	
+	mpp.clear();
+	mpp[suffix[n]]++;
+	
+	
+	for(int i=n-2;i>=1;i--){
+		ll c =total - suffix[i+1];
+		if(c==0 && suffix[i+1]==0){
+			ans+=mpp[0];
+		}
+		if(c==0 && suffix[i+1]!=0){
+			ans+=mpp[total];
+			
+		}
+		if(c!=0 && suffix[i+1]==0){
+			ans+=mpp[0];
+		}
+		
+		mpp[suffix[i+1]]++;
+		
+	}
+	
+	cout<<ans<<endl;
+	t--;
+   }
+	
+
+	
+	
+    
+	return 0;
+}
