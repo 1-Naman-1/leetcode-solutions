@@ -63,3 +63,4 @@
 | 61 | [First Matching Character From Both Ends](./LeetCode/Easy/First%20Matching%20Character%20From%20Both%20Ends) | [LeetCode](https://leetcode.com/problems/first-matching-character-from-both-ends/) | Easy | 04 Dec 2026 | 06:43 pm |
 | 62 | [Resulting String After Adjacent Removals](./LeetCode/Medium/Resulting%20String%20After%20Adjacent%20Removals) | [LeetCode](https://leetcode.com/problems/resulting-string-after-adjacent-removals/) | Medium | 05 Dec 2026 | 11:08 pm |
 | 63 | [C - Double Split Experiment](./Codeforces/basic/C%20-%20Double%20Split%20Experiment) | [Codeforces](https://codeforces.com/contest/2294/problem/C) | basic | 07 Dec 2026 | 12:49 am |
+| 64 | [D - Unexpected Precipitation](./Codeforces/basic/D%20-%20Unexpected%20Precipitation) | [Codeforces](https://codeforces.com/contest/2292/problem/D) | basic | 07 Dec 2026 | 12:48 pm |

@@ -1,0 +1,99 @@
+#include <iostream>
+#include<bits/stdc++.h>
+typedef long long int ll;
+
+
+using namespace std;
+
+int main() {
+	// your code goes here
+	
+	int t;
+    cin>>t;
+    while(t>0){
+    	
+    
+	int n;
+	cin>>n;
+	vector<int> a(n+1);
+	for(int i=1;i<=n;i++){
+		cin>>a[i];
+	}
+	vector<int> b(n+1);
+	for(int i=1;i<=n;i++){
+		cin>>b[i];
+	}
+	
+	vector<pair<ll,ll>> dp1(n+1,{0,0});
+	vector<pair<ll,ll>> dp2(n+1,{0,0});
+	int i=n;
+	
+	if(a[n]>=b[n]){
+		dp1[n].first = a[i];
+		dp1[n].second = b[i];
+		dp2[n].first = b[i];
+		dp2[n].second = a[i];
+	}
+	else{
+		dp1[n].first = 0;
+		dp1[n].second = 0;
+		dp2[n].first = 0;
+		dp2[n].second = 0;
+	}
+	
+	for(int i=n-1;i>=1;i--){
+		ll sunny1 = a[i]+dp1[i+1].first;
+		ll aubrey1 = b[i] + dp1[i+1].second;
+		ll d1 = sunny1-aubrey1;
+		ll sunny2 = dp2[i+1].first;
+		ll aubrey2 = dp2[i+1].second;
+		ll d2 = sunny2-aubrey2;
+		if(d1>=d2){
+			dp1[i].first = sunny1;
+			dp1[i].second = aubrey1;
+		}
+		else{
+			dp1[i].first = sunny2;
+			dp1[i].second = aubrey2;
+			
+		}
+		
+		
+		sunny1 = b[i] + dp2[i+1].first;
+		aubrey1 = a[i] + dp2[i+1].second;
+		d1 = aubrey1-sunny1;
+		sunny2 = dp1[i+1].first;
+		aubrey2 = dp1[i+1].second;
+		d2 = aubrey2-sunny2;
+		if(d1>=d2){
+			dp2[i].first = sunny1;
+			dp2[i].second = aubrey1;
+			
+		}
+		else{
+			dp2[i].first = sunny2;
+			dp2[i].second = aubrey2;
+			
+		}
+		
+	}
+	
+	if(dp1[1].first > dp1[1].second){
+		cout<<"Sunny"<<endl;
+	}
+	else if(dp1[1].first<dp1[1].second){
+		cout<<"Aubrey"<<endl;
+	}
+	else{
+		cout<<"Draw"<<endl;
+		
+	}
+	
+	t--;
+	
+	
+	
+    }
+    return 0;
+    
+}

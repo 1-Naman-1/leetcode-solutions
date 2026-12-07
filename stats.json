@@ -1,14 +1,14 @@
 {
-  "totalSolved": 63,
+  "totalSolved": 64,
   "currentStreak": 1,
   "maxStreak": 7,
   "lastSyncDate": "2026-12-07",
-  "todayCount": 1,
+  "todayCount": 2,
   "difficultyCounts": {
     "easy": 21,
     "medium": 36,
     "hard": 5,
-    "basic": 1
+    "basic": 2
   },
   "syncedProblems": {
     "LeetCode_Create_Grid_With_Exactly_One_Path": true,
@@ -73,7 +73,8 @@
     "LeetCode_Maximum_Length_Substring_With_Two_Occurrences": true,
     "LeetCode_First_Matching_Character_From_Both_Ends": true,
     "LeetCode_Resulting_String_After_Adjacent_Removals": true,
-    "Codeforces_C_-_Double_Split_Experiment": true
+    "Codeforces_C_-_Double_Split_Experiment": true,
+    "Codeforces_D_-_Unexpected_Precipitation": true
   },
   "activityHistory": {
     "2026-10-29": 6,
@@ -103,9 +104,10 @@
     "2026-12-02": 1,
     "2026-12-04": 1,
     "2026-12-05": 1,
-    "2026-12-07": 1
+    "2026-12-07": 2
   },
   "todayProblems": [
-    "C - Double Split Experiment"
+    "C - Double Split Experiment",
+    "D - Unexpected Precipitation"
   ]
 }
