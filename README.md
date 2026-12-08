@@ -64,3 +64,4 @@
 | 62 | [Resulting String After Adjacent Removals](./LeetCode/Medium/Resulting%20String%20After%20Adjacent%20Removals) | [LeetCode](https://leetcode.com/problems/resulting-string-after-adjacent-removals/) | Medium | 05 Dec 2026 | 11:08 pm |
 | 63 | [C - Double Split Experiment](./Codeforces/basic/C%20-%20Double%20Split%20Experiment) | [Codeforces](https://codeforces.com/contest/2294/problem/C) | basic | 07 Dec 2026 | 12:49 am |
 | 64 | [D - Unexpected Precipitation](./Codeforces/basic/D%20-%20Unexpected%20Precipitation) | [Codeforces](https://codeforces.com/contest/2292/problem/D) | basic | 07 Dec 2026 | 12:48 pm |
+| 65 | [Distribute Elements Into Two Arrays I](./LeetCode/Easy/Distribute%20Elements%20Into%20Two%20Arrays%20I) | [LeetCode](https://leetcode.com/problems/distribute-elements-into-two-arrays-i/) | Easy | 08 Dec 2026 | 04:36 pm |
