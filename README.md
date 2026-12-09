@@ -65,3 +65,4 @@
 | 63 | [C - Double Split Experiment](./Codeforces/basic/C%20-%20Double%20Split%20Experiment) | [Codeforces](https://codeforces.com/contest/2294/problem/C) | basic | 07 Dec 2026 | 12:49 am |
 | 64 | [D - Unexpected Precipitation](./Codeforces/basic/D%20-%20Unexpected%20Precipitation) | [Codeforces](https://codeforces.com/contest/2292/problem/D) | basic | 07 Dec 2026 | 12:48 pm |
 | 65 | [Distribute Elements Into Two Arrays I](./LeetCode/Easy/Distribute%20Elements%20Into%20Two%20Arrays%20I) | [LeetCode](https://leetcode.com/problems/distribute-elements-into-two-arrays-i/) | Easy | 08 Dec 2026 | 04:36 pm |
+| 66 | [Game of Divisible Sums](./LeetCode/Medium/Game%20of%20Divisible%20Sums) | [LeetCode](https://leetcode.com/problems/game-of-divisible-sums/) | Medium | 09 Dec 2026 | 08:18 pm |

@@ -1,12 +1,12 @@
 {
-  "totalSolved": 65,
-  "currentStreak": 2,
+  "totalSolved": 66,
+  "currentStreak": 3,
   "maxStreak": 7,
-  "lastSyncDate": "2026-12-08",
+  "lastSyncDate": "2026-12-09",
   "todayCount": 1,
   "difficultyCounts": {
     "easy": 22,
-    "medium": 36,
+    "medium": 37,
     "hard": 5,
     "basic": 2
   },
@@ -75,7 +75,8 @@
     "LeetCode_Resulting_String_After_Adjacent_Removals": true,
     "Codeforces_C_-_Double_Split_Experiment": true,
     "Codeforces_D_-_Unexpected_Precipitation": true,
-    "LeetCode_Distribute_Elements_Into_Two_Arrays_I": true
+    "LeetCode_Distribute_Elements_Into_Two_Arrays_I": true,
+    "LeetCode_Game_of_Divisible_Sums": true
   },
   "activityHistory": {
     "2026-10-29": 6,
@@ -106,9 +107,10 @@
     "2026-12-04": 1,
     "2026-12-05": 1,
     "2026-12-07": 2,
-    "2026-12-08": 1
+    "2026-12-08": 1,
+    "2026-12-09": 1
   },
   "todayProblems": [
-    "Distribute Elements Into Two Arrays I"
+    "Game of Divisible Sums"
   ]
 }
