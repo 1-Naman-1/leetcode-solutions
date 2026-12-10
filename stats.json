@@ -1,12 +1,12 @@
 {
-  "totalSolved": 66,
-  "currentStreak": 3,
+  "totalSolved": 67,
+  "currentStreak": 1,
   "maxStreak": 7,
-  "lastSyncDate": "2026-12-09",
+  "lastSyncDate": "2026-12-11",
   "todayCount": 1,
   "difficultyCounts": {
     "easy": 22,
-    "medium": 37,
+    "medium": 38,
     "hard": 5,
     "basic": 2
   },
@@ -76,7 +76,8 @@
     "Codeforces_C_-_Double_Split_Experiment": true,
     "Codeforces_D_-_Unexpected_Precipitation": true,
     "LeetCode_Distribute_Elements_Into_Two_Arrays_I": true,
-    "LeetCode_Game_of_Divisible_Sums": true
+    "LeetCode_Game_of_Divisible_Sums": true,
+    "LeetCode_Minimum_Number_of_Food_Buckets_to_Feed_the_Hamsters": true
   },
   "activityHistory": {
     "2026-10-29": 6,
@@ -108,9 +109,10 @@
     "2026-12-05": 1,
     "2026-12-07": 2,
     "2026-12-08": 1,
-    "2026-12-09": 1
+    "2026-12-09": 1,
+    "2026-12-11": 1
   },
   "todayProblems": [
-    "Game of Divisible Sums"
+    "Minimum Number of Food Buckets to Feed the Hamsters"
   ]
 }
