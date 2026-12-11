@@ -67,3 +67,4 @@
 | 65 | [Distribute Elements Into Two Arrays I](./LeetCode/Easy/Distribute%20Elements%20Into%20Two%20Arrays%20I) | [LeetCode](https://leetcode.com/problems/distribute-elements-into-two-arrays-i/) | Easy | 08 Dec 2026 | 04:36 pm |
 | 66 | [Game of Divisible Sums](./LeetCode/Medium/Game%20of%20Divisible%20Sums) | [LeetCode](https://leetcode.com/problems/game-of-divisible-sums/) | Medium | 09 Dec 2026 | 08:18 pm |
 | 67 | [Minimum Number of Food Buckets to Feed the Hamsters](./LeetCode/Medium/Minimum%20Number%20of%20Food%20Buckets%20to%20Feed%20the%20Hamsters) | [LeetCode](https://leetcode.com/problems/minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium | 11 Dec 2026 | 01:13 am |
+| 68 | [Subsequence After One Replacement](./LeetCode/Medium/Subsequence%20After%20One%20Replacement) | [LeetCode](https://leetcode.com/problems/subsequence-after-one-replacement/) | Medium | 11 Dec 2026 | 05:48 pm |
