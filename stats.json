@@ -1,12 +1,12 @@
 {
-  "totalSolved": 69,
-  "currentStreak": 1,
+  "totalSolved": 70,
+  "currentStreak": 2,
   "maxStreak": 7,
-  "lastSyncDate": "2026-12-13",
+  "lastSyncDate": "2026-12-14",
   "todayCount": 1,
   "difficultyCounts": {
     "easy": 23,
-    "medium": 39,
+    "medium": 40,
     "hard": 5,
     "basic": 2
   },
@@ -79,7 +79,8 @@
     "LeetCode_Game_of_Divisible_Sums": true,
     "LeetCode_Minimum_Number_of_Food_Buckets_to_Feed_the_Hamsters": true,
     "LeetCode_Subsequence_After_One_Replacement": true,
-    "LeetCode_Replace_All_Digits_with_Characters": true
+    "LeetCode_Replace_All_Digits_with_Characters": true,
+    "LeetCode_Count_Pairs_With_Equal_Digit_Sum_and_Index_Gap": true
   },
   "activityHistory": {
     "2026-10-29": 6,
@@ -113,9 +114,10 @@
     "2026-12-08": 1,
     "2026-12-09": 1,
     "2026-12-11": 2,
-    "2026-12-13": 1
+    "2026-12-13": 1,
+    "2026-12-14": 1
   },
   "todayProblems": [
-    "Replace All Digits with Characters"
+    "Count Pairs With Equal Digit Sum and Index Gap"
   ]
 }
