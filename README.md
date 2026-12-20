@@ -72,3 +72,4 @@
 | 70 | [Count Pairs With Equal Digit Sum and Index Gap](./LeetCode/Medium/Count%20Pairs%20With%20Equal%20Digit%20Sum%20and%20Index%20Gap) | [LeetCode](https://leetcode.com/problems/count-pairs-with-equal-digit-sum-and-index-gap/) | Medium | 14 Dec 2026 | 05:03 pm |
 | 71 | [Longest Mirror Subsequence](./LeetCode/Hard/Longest%20Mirror%20Subsequence) | [LeetCode](https://leetcode.com/problems/longest-mirror-subsequence/) | Hard | 15 Dec 2026 | 03:49 am |
 | 72 | [Check If String Is a Prefix of Array](./LeetCode/Easy/Check%20If%20String%20Is%20a%20Prefix%20of%20Array) | [LeetCode](https://leetcode.com/problems/check-if-string-is-a-prefix-of-array/) | Easy | 19 Dec 2026 | 09:11 pm |
+| 73 | [Count Good Arrays](./LeetCode/Medium/Count%20Good%20Arrays) | [LeetCode](https://leetcode.com/problems/count-good-arrays/) | Medium | 20 Dec 2026 | 11:17 am |
