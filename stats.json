@@ -1,12 +1,12 @@
 {
-  "totalSolved": 73,
-  "currentStreak": 2,
+  "totalSolved": 74,
+  "currentStreak": 3,
   "maxStreak": 7,
-  "lastSyncDate": "2026-12-20",
+  "lastSyncDate": "2026-12-21",
   "todayCount": 1,
   "difficultyCounts": {
     "easy": 24,
-    "medium": 41,
+    "medium": 42,
     "hard": 6,
     "basic": 2
   },
@@ -83,7 +83,8 @@
     "LeetCode_Count_Pairs_With_Equal_Digit_Sum_and_Index_Gap": true,
     "LeetCode_Longest_Mirror_Subsequence": true,
     "LeetCode_Check_If_String_Is_a_Prefix_of_Array": true,
-    "LeetCode_Count_Good_Arrays": true
+    "LeetCode_Count_Good_Arrays": true,
+    "LeetCode_Paint_House_IV": true
   },
   "activityHistory": {
     "2026-10-29": 6,
@@ -121,9 +122,10 @@
     "2026-12-14": 1,
     "2026-12-15": 1,
     "2026-12-19": 1,
-    "2026-12-20": 1
+    "2026-12-20": 1,
+    "2026-12-21": 1
   },
   "todayProblems": [
-    "Count Good Arrays"
+    "Paint House IV"
   ]
 }
