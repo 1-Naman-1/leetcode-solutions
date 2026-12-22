@@ -74,3 +74,4 @@
 | 72 | [Check If String Is a Prefix of Array](./LeetCode/Easy/Check%20If%20String%20Is%20a%20Prefix%20of%20Array) | [LeetCode](https://leetcode.com/problems/check-if-string-is-a-prefix-of-array/) | Easy | 19 Dec 2026 | 09:11 pm |
 | 73 | [Count Good Arrays](./LeetCode/Medium/Count%20Good%20Arrays) | [LeetCode](https://leetcode.com/problems/count-good-arrays/) | Medium | 20 Dec 2026 | 11:17 am |
 | 74 | [Paint House IV](./LeetCode/Medium/Paint%20House%20IV) | [LeetCode](https://leetcode.com/problems/paint-house-iv/) | Medium | 21 Dec 2026 | 11:55 pm |
+| 75 | [Minimum Deletions for At Most K Distinct Characters](./LeetCode/Easy/Minimum%20Deletions%20for%20At%20Most%20K%20Distinct%20Characters) | [LeetCode](https://leetcode.com/problems/minimum-deletions-for-at-most-k-distinct-characters/) | Easy | 22 Dec 2026 | 05:51 pm |
