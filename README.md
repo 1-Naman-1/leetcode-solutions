@@ -76,3 +76,4 @@
 | 74 | [Paint House IV](./LeetCode/Medium/Paint%20House%20IV) | [LeetCode](https://leetcode.com/problems/paint-house-iv/) | Medium | 21 Dec 2026 | 11:55 pm |
 | 75 | [Minimum Deletions for At Most K Distinct Characters](./LeetCode/Easy/Minimum%20Deletions%20for%20At%20Most%20K%20Distinct%20Characters) | [LeetCode](https://leetcode.com/problems/minimum-deletions-for-at-most-k-distinct-characters/) | Easy | 22 Dec 2026 | 05:51 pm |
 | 76 | [Palindromic Substrings](./LeetCode/Medium/Palindromic%20Substrings) | [LeetCode](https://leetcode.com/problems/palindromic-substrings/) | Medium | 22 Dec 2026 | 10:34 pm |
+| 77 | [Longest Palindromic Subsequence](./LeetCode/Medium/Longest%20Palindromic%20Subsequence) | [LeetCode](https://leetcode.com/problems/longest-palindromic-subsequence/) | Medium | 23 Dec 2026 | 05:03 pm |
