@@ -1,13 +1,13 @@
 {
-  "totalSolved": 79,
+  "totalSolved": 80,
   "currentStreak": 6,
   "maxStreak": 7,
   "lastSyncDate": "2026-12-24",
-  "todayCount": 1,
+  "todayCount": 2,
   "difficultyCounts": {
     "easy": 25,
     "medium": 45,
-    "hard": 7,
+    "hard": 8,
     "basic": 2
   },
   "syncedProblems": {
@@ -89,7 +89,8 @@
     "LeetCode_Palindromic_Substrings": true,
     "LeetCode_Longest_Palindromic_Subsequence": true,
     "LeetCode_Longest_Palindromic_Subsequence_After_at_Most_K_Operations": true,
-    "LeetCode_Burst_Balloons": true
+    "LeetCode_Burst_Balloons": true,
+    "LeetCode_Maximum_XOR_Score_Subarray_Queries": true
   },
   "activityHistory": {
     "2026-10-29": 6,
@@ -131,9 +132,10 @@
     "2026-12-21": 1,
     "2026-12-22": 2,
     "2026-12-23": 2,
-    "2026-12-24": 1
+    "2026-12-24": 2
   },
   "todayProblems": [
-    "Burst Balloons"
+    "Burst Balloons",
+    "Maximum XOR Score Subarray Queries"
   ]
 }
