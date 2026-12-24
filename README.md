@@ -78,3 +78,4 @@
 | 76 | [Palindromic Substrings](./LeetCode/Medium/Palindromic%20Substrings) | [LeetCode](https://leetcode.com/problems/palindromic-substrings/) | Medium | 22 Dec 2026 | 10:34 pm |
 | 77 | [Longest Palindromic Subsequence](./LeetCode/Medium/Longest%20Palindromic%20Subsequence) | [LeetCode](https://leetcode.com/problems/longest-palindromic-subsequence/) | Medium | 23 Dec 2026 | 05:03 pm |
 | 78 | [Longest Palindromic Subsequence After at Most K Operations](./LeetCode/Medium/Longest%20Palindromic%20Subsequence%20After%20at%20Most%20K%20Operations) | [LeetCode](https://leetcode.com/problems/longest-palindromic-subsequence-after-at-most-k-operations/) | Medium | 23 Dec 2026 | 05:35 pm |
+| 79 | [Burst Balloons](./LeetCode/Hard/Burst%20Balloons) | [LeetCode](https://leetcode.com/problems/burst-balloons/) | Hard | 24 Dec 2026 | 02:02 pm |
