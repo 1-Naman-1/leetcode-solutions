@@ -80,3 +80,4 @@
 | 78 | [Longest Palindromic Subsequence After at Most K Operations](./LeetCode/Medium/Longest%20Palindromic%20Subsequence%20After%20at%20Most%20K%20Operations) | [LeetCode](https://leetcode.com/problems/longest-palindromic-subsequence-after-at-most-k-operations/) | Medium | 23 Dec 2026 | 05:35 pm |
 | 79 | [Burst Balloons](./LeetCode/Hard/Burst%20Balloons) | [LeetCode](https://leetcode.com/problems/burst-balloons/) | Hard | 24 Dec 2026 | 02:02 pm |
 | 80 | [Maximum XOR Score Subarray Queries](./LeetCode/Hard/Maximum%20XOR%20Score%20Subarray%20Queries) | [LeetCode](https://leetcode.com/problems/maximum-xor-score-subarray-queries/) | Hard | 24 Dec 2026 | 04:58 pm |
+| 81 | [Toggle Light Bulbs](./LeetCode/Easy/Toggle%20Light%20Bulbs) | [LeetCode](https://leetcode.com/problems/toggle-light-bulbs/) | Easy | 26 Dec 2026 | 07:48 pm |
