@@ -1,12 +1,12 @@
 {
-  "totalSolved": 81,
-  "currentStreak": 1,
+  "totalSolved": 82,
+  "currentStreak": 2,
   "maxStreak": 7,
-  "lastSyncDate": "2026-12-26",
+  "lastSyncDate": "2026-12-27",
   "todayCount": 1,
   "difficultyCounts": {
     "easy": 26,
-    "medium": 45,
+    "medium": 46,
     "hard": 8,
     "basic": 2
   },
@@ -91,7 +91,8 @@
     "LeetCode_Longest_Palindromic_Subsequence_After_at_Most_K_Operations": true,
     "LeetCode_Burst_Balloons": true,
     "LeetCode_Maximum_XOR_Score_Subarray_Queries": true,
-    "LeetCode_Toggle_Light_Bulbs": true
+    "LeetCode_Toggle_Light_Bulbs": true,
+    "LeetCode_Best_Time_to_Buy_and_Sell_Stock_V": true
   },
   "activityHistory": {
     "2026-10-29": 6,
@@ -134,9 +135,10 @@
     "2026-12-22": 2,
     "2026-12-23": 2,
     "2026-12-24": 2,
-    "2026-12-26": 1
+    "2026-12-26": 1,
+    "2026-12-27": 1
   },
   "todayProblems": [
-    "Toggle Light Bulbs"
+    "Best Time to Buy and Sell Stock V"
   ]
 }
