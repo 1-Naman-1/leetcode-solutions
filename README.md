@@ -83,3 +83,4 @@
 | 81 | [Toggle Light Bulbs](./LeetCode/Easy/Toggle%20Light%20Bulbs) | [LeetCode](https://leetcode.com/problems/toggle-light-bulbs/) | Easy | 26 Dec 2026 | 07:48 pm |
 | 82 | [Best Time to Buy and Sell Stock V](./LeetCode/Medium/Best%20Time%20to%20Buy%20and%20Sell%20Stock%20V) | [LeetCode](https://leetcode.com/problems/best-time-to-buy-and-sell-stock-v/) | Medium | 27 Dec 2026 | 02:51 am |
 | 83 | [Traffic Signal Color](./LeetCode/Easy/Traffic%20Signal%20Color) | [LeetCode](https://leetcode.com/problems/traffic-signal-color/) | Easy | 27 Dec 2026 | 05:00 pm |
+| 84 | [Maximum Strength of K Disjoint Subarrays](./LeetCode/Hard/Maximum%20Strength%20of%20K%20Disjoint%20Subarrays) | [LeetCode](https://leetcode.com/problems/maximum-strength-of-k-disjoint-subarrays/) | Hard | 28 Dec 2026 | 03:22 am |

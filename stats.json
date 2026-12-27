@@ -1,13 +1,13 @@
 {
-  "totalSolved": 83,
-  "currentStreak": 2,
+  "totalSolved": 84,
+  "currentStreak": 3,
   "maxStreak": 7,
-  "lastSyncDate": "2026-12-27",
-  "todayCount": 2,
+  "lastSyncDate": "2026-12-28",
+  "todayCount": 1,
   "difficultyCounts": {
     "easy": 27,
     "medium": 46,
-    "hard": 8,
+    "hard": 9,
     "basic": 2
   },
   "syncedProblems": {
@@ -93,7 +93,8 @@
     "LeetCode_Maximum_XOR_Score_Subarray_Queries": true,
     "LeetCode_Toggle_Light_Bulbs": true,
     "LeetCode_Best_Time_to_Buy_and_Sell_Stock_V": true,
-    "LeetCode_Traffic_Signal_Color": true
+    "LeetCode_Traffic_Signal_Color": true,
+    "LeetCode_Maximum_Strength_of_K_Disjoint_Subarrays": true
   },
   "activityHistory": {
     "2026-10-29": 6,
@@ -137,10 +138,10 @@
     "2026-12-23": 2,
     "2026-12-24": 2,
     "2026-12-26": 1,
-    "2026-12-27": 2
+    "2026-12-27": 2,
+    "2026-12-28": 1
   },
   "todayProblems": [
-    "Best Time to Buy and Sell Stock V",
-    "Traffic Signal Color"
+    "Maximum Strength of K Disjoint Subarrays"
   ]
 }
