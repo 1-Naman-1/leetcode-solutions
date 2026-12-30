@@ -85,3 +85,4 @@
 | 83 | [Traffic Signal Color](./LeetCode/Easy/Traffic%20Signal%20Color) | [LeetCode](https://leetcode.com/problems/traffic-signal-color/) | Easy | 27 Dec 2026 | 05:00 pm |
 | 84 | [Maximum Strength of K Disjoint Subarrays](./LeetCode/Hard/Maximum%20Strength%20of%20K%20Disjoint%20Subarrays) | [LeetCode](https://leetcode.com/problems/maximum-strength-of-k-disjoint-subarrays/) | Hard | 28 Dec 2026 | 03:22 am |
 | 85 | [Kth Distinct String in an Array](./LeetCode/Easy/Kth%20Distinct%20String%20in%20an%20Array) | [LeetCode](https://leetcode.com/problems/kth-distinct-string-in-an-array/) | Easy | 30 Dec 2026 | 05:43 pm |
+| 86 | [Smallest Substring With Identical Characters I](./LeetCode/Hard/Smallest%20Substring%20With%20Identical%20Characters%20I) | [LeetCode](https://leetcode.com/problems/smallest-substring-with-identical-characters-i/) | Hard | 31 Dec 2026 | 01:36 am |
