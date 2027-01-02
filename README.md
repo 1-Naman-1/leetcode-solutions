@@ -87,3 +87,4 @@
 | 85 | [Kth Distinct String in an Array](./LeetCode/Easy/Kth%20Distinct%20String%20in%20an%20Array) | [LeetCode](https://leetcode.com/problems/kth-distinct-string-in-an-array/) | Easy | 30 Dec 2026 | 05:43 pm |
 | 86 | [Smallest Substring With Identical Characters I](./LeetCode/Hard/Smallest%20Substring%20With%20Identical%20Characters%20I) | [LeetCode](https://leetcode.com/problems/smallest-substring-with-identical-characters-i/) | Hard | 31 Dec 2026 | 01:36 am |
 | 87 | [Smallest Substring With Identical Characters II](./LeetCode/Hard/Smallest%20Substring%20With%20Identical%20Characters%20II) | [LeetCode](https://leetcode.com/problems/smallest-substring-with-identical-characters-ii/) | Hard | 31 Dec 2026 | 01:37 am |
+| 88 | [Second Largest Digit in a String](./LeetCode/Easy/Second%20Largest%20Digit%20in%20a%20String) | [LeetCode](https://leetcode.com/problems/second-largest-digit-in-a-string/) | Easy | 02 Jan 2027 | 06:38 am |
